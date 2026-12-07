@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//magenda tests//EN
+BEGIN:VEVENT
+UID:folded@example.test
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+SUMMARY:Reminder
+END:VALARM
+SUMMARY:A very long meeting title that Outlook folds across two
+  lines
+LOCATION:Room 1 [Google Meet]\; https://meet.go
+	ogle.com/abc-defg-hij
+DTSTART;TZID=Eastern Standard Time:20261203T090000
+DTEND;TZID=Eastern Standard Time:20261203T093000
+END:VEVENT
+BEGIN:VEVENT
+UID:escaped@example.test
+SUMMARY:Plan\, review\; decide \\ ship
+LOCATION:Conference Room 4
+DTSTART;TZID=Eastern Standard Time:20261203T100000
+DTEND;TZID=Eastern Standard Time:20261203T103000
+END:VEVENT
+BEGIN:VEVENT
+UID:parenthesized@example.test
+SUMMARY:Parenthesized link
+LOCATION:Zoom (https://example.zoom.us/j/7778889999?pwd=abc).
+DTSTART;TZID=Eastern Standard Time:20261203T110000
+DTEND;TZID=Eastern Standard Time:20261203T113000
+END:VEVENT
+BEGIN:VEVENT
+UID:untitled@example.test
+LOCATION:Room 2\nhttps://example.test/room-2
+DTSTART;TZID=Eastern Standard Time:20261203T120000
+DTEND;TZID=Eastern Standard Time:20261203T123000
+END:VEVENT
+END:VCALENDAR
